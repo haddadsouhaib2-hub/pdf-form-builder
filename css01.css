@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Tahoma;
+  background: #f4f4f4;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-box {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+input, select, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+.sidebar {
+  width: 200px;
+  background: #222;
+  color: white;
+  height: 100vh;
+  padding: 10px;
+  position: fixed;
+}
+
+.sidebar a {
+  color: white;
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+}
+
+.main {
+  margin-right: 200px;
+  padding: 10px;
+}
+
+.split {
+  display: flex;
+  gap: 10px;
+}
+
+.pdf-area, .form-area {
+  background: white;
+  padding: 10px;
+  flex: 1;
+  border-radius: 6px;
+}
