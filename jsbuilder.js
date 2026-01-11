@@ -1,9 +1,31 @@
-function addField() {
-  const q = document.getElementById('question').value;
-  const type = document.getElementById('fieldType').value;
+export let fields = [];
 
-  const div = document.createElement('div');
-  div.innerHTML = `<label>${q}</label><input type="${type}">`;
+window.addField = () => {
+  const el = document.createElement("div");
+  el.className = "field";
+  el.textContent = question.value;
+  el.style.top = "20px";
+  el.style.left = "20px";
+  overlay.appendChild(el);
 
-  document.getElementById('formPreview').appendChild(div);
+  drag(el);
+
+  fields.push({
+    question: question.value,
+    x: 20,
+    y: 20,
+    type: type.value
+  });
+
+  question.value = "";
+};
+
+function drag(el) {
+  el.onmousedown = e => {
+    document.onmousemove = m => {
+      el.style.left = m.offsetX + "px";
+      el.style.top = m.offsetY + "px";
+    };
+    document.onmouseup = () => document.onmousemove = null;
+  };
 }
